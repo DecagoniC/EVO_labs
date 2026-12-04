@@ -1,0 +1,22 @@
+{
+  "experiment": {
+    "runs": 20,
+    "seed_base": 40000,
+    "eval_seed_base": 700000,
+    "pop": 40,
+    "generations": 30,
+    "matches_per_opponent": 8,
+    "checkpoints": 31
+  },
+  "nsga2": {
+    "eta_c": 15.0,
+    "eta_m": 20.0,
+    "pc": 0.9,
+    "pm": 0.125
+  },
+  "weights": [
+    {"name": "win_focus", "weights": [0.70, 0.15, 0.15], "description": "Приоритет доли побед"},
+    {"name": "time_focus", "weights": [0.15, 0.70, 0.15], "description": "Приоритет времени решения"},
+    {"name": "div_focus", "weights": [0.15, 0.15, 0.70], "description": "Приоритет разнообразия"}
+  ]
+}

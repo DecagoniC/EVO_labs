@@ -1,0 +1,20 @@
+{
+  "dimension": 7,
+  "known_argmin": [
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0
+  ],
+  "f_at_known_argmin": 0.0,
+  "f_near_min_min": 0.018840705677813485,
+  "f_near_min_max": 0.32497164559743635,
+  "f_at_origin": 0.5,
+  "f_at_upper_corner": 75096.99991249562,
+  "random_probe_min": 1688.0190914782604,
+  "random_probe_all_nonnegative": true,
+  "note": "HGBat: global minimum 0 at x_i=-1 (CEC hard benchmark family)"
+}

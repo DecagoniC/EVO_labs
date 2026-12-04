@@ -1,0 +1,46 @@
+{
+  "problem": {
+    "name": "HGBat",
+    "variant": 20,
+    "dimension": 7,
+    "lower": -100.0,
+    "upper": 100.0,
+    "known_minimum": 0.0,
+    "known_argmin": -1.0
+  },
+  "experiment": {
+    "budget": 99900,
+    "runs": 20,
+    "seed_base": 20000,
+    "checkpoints": 100
+  },
+  "base": {
+    "pop": 100,
+    "pm": 0.14285714285714285,
+    "pc": 0.9,
+    "eta_c": 15.0,
+    "sigma": 1.0,
+    "selection": "tournament",
+    "tour_k": 3,
+    "rank_pressure": 1.0,
+    "crossover": "sbx",
+    "bounds_mode": "clip",
+    "elite": 2,
+    "adaptive": false,
+    "adapt_gamma": 0.5,
+    "adapt_target": 0.2,
+    "adapt_sigma_min": 0.05,
+    "adapt_sigma_max": 20.0
+  },
+  "configs": [
+    {"name": "baseline_pop100", "description": "Базовая конфигурация: pop=100, p_m=1/d, турнир k=3, SBX, sigma=1.0, клиппинг"},
+    {"name": "pop50", "pop": 50, "description": "Меньшая популяция при том же бюджете"},
+    {"name": "pop150", "pop": 150, "description": "Большая популяция при том же бюджете"},
+    {"name": "pm0.05", "pm": 0.05, "description": "Низкая вероятность мутации"},
+    {"name": "pm0.30", "pm": 0.30, "description": "Высокая вероятность мутации"},
+    {"name": "rank_selection", "selection": "rank", "description": "Линейная ранговая селекция вместо турнирной"},
+    {"name": "arithmetic_crossover", "crossover": "arithmetic", "description": "Арифметический кроссинговер вместо SBX"},
+    {"name": "reflect_bounds", "bounds_mode": "reflect", "description": "Отражение вместо клиппинга на границах"},
+    {"name": "adaptive_sigma", "adaptive": true, "sigma": 1.0, "description": "Адаптивный масштаб гауссовской мутации по правилу 1/5"}
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "data": {
+    "path": "data/dishes.csv",
+    "seed": 10227,
+    "description": "42 синтетических блюда, seed = 10000 + 100*Q + N = 10227"
+  },
+  "experiment": {
+    "runs": 20,
+    "seed_base": 30000,
+    "budget": 4000,
+    "checkpoints": 100,
+    "greedy_restarts": 4000
+  },
+  "constraints": {
+    "day_dishes_min": 3,
+    "day_dishes_max": 6,
+    "weekly_dish_max": 2,
+    "distinct_min": 20,
+    "categories_per_day_min": 2,
+    "kcal_min": 1900.0,
+    "kcal_max": 2500.0,
+    "protein_min": 60.0,
+    "fat_min": 40.0,
+    "fat_max": 100.0,
+    "carbs_min": 220.0,
+    "carbs_max": 380.0,
+    "weekly_budget": 3500.0,
+    "ideal": [2200.0, 90.0, 70.0, 300.0],
+    "scales": [200.0, 30.0, 20.0, 50.0],
+    "soft_weight": 200.0,
+    "penalty_weight": 1000.0
+  },
+  "base": {
+    "pop": 50,
+    "pc": 0.9,
+    "pm_cell": 0.02,
+    "pm_move": 0.35,
+    "tour_k": 3,
+    "elite": 2,
+    "repair": true,
+    "crossover": "day",
+    "penalty_weight": 1000.0
+  },
+  "configs": [
+    {"name": "repair_day", "description": "Ремонт допустимости + покомпонентный (по дням) кроссовер"},
+    {"name": "repair_uniform", "crossover": "uniform", "description": "Ремонт допустимости + равномерный поклеточный кроссовер"},
+    {"name": "penalty_1000", "repair": false, "penalty_weight": 1000.0, "description": "Штраф 1000 за единицу нарушения, без ремонта"},
+    {"name": "penalty_10000", "repair": false, "penalty_weight": 10000.0, "description": "Штраф 10000 за единицу нарушения, без ремонта"}
+  ]
+}

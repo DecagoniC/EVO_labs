@@ -1,0 +1,16 @@
+{
+  "nsga2_hv_best": 1.111466093715912,
+  "nsga2_hv_mean": 1.0480829488569903,
+  "nsga2_hv_median": 1.0656280023199247,
+  "nsga2_hv_std": 0.05323463777673928,
+  "nsga2_hv_worst": 0.896304419015373,
+  "nsga2_merged_hv": 1.1281510199838172,
+  "weighted_union_hv": 1.1333081086752494,
+  "weighted_hv_per_set": {
+    "win_focus": 1.0627312486132436,
+    "time_focus": 1.1213417534915104,
+    "div_focus": 1.026764039284049
+  },
+  "n_weighted_solutions": 60,
+  "weighted_dominated_fraction": 0.7666666666666667
+}
