@@ -6,7 +6,7 @@
 
 ## Установка
 
-Из корня курса `labs_evprog`:
+Из корня репозитория:
 
 ```bash
 python -m pip install -r requirements.txt
@@ -16,7 +16,7 @@ python -m pip install -r requirements.txt
 
 ## Запуск
 
-Из корня `labs_evprog`:
+Из корня репозитория:
 
 ```bash
 python lab1/run_lab1.py
